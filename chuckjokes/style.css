@@ -1,0 +1,88 @@
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #545454;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 16px;
+    }
+
+    #app {
+      width: 100%;
+      max-width: 680px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .header p {
+      font-size: ;
+      color: #888;
+      margin-top: 0.4rem;
+    }
+
+    .joke-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .joke-item {
+      background: #Ff6700;
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .joke-number {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #Ff6700;
+      background: #545454;
+      border-radius: 6px;
+      padding: 3px 9px;
+      min-width: 30px;
+      text-align: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .joke-text {
+      font-size: 0.975rem;
+      color: #ffffff;
+      line-height: 1.65;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      color: #aaa;
+    }
+    .footer-art {
+        font-family: monospace;
+        font-size: 0.6rem;
+        line-height: 1.2;
+        text-align: center;
+        color: #aaa;
+        margin-top: 2rem;
+        overflow-x: auto; /* por si la pantalla es chica */
+    }
